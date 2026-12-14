@@ -1,2 +1,2 @@
-# KEYWATCH---Smart-Contract-Permission-Intelligence-Platform
-A web-based platform that monitors smart contract permissions, compares permission changes, identifies potential security risks, and provides risk explanations and security review reports.
+# SkillSync - University Skill Gap Analysis System
+SkillSync is an web application that identifies the gap between students' existing skills and the skills required by industries. It provides personalised learning recommendations and career guidance to help students improve their skills and become industry-ready.
