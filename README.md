@@ -1,3 +1,5 @@
-# SkillSync – University Skill Gap Analysis System
+UniAlign
 
-An AI-powered web application that identifies the gap between university students' existing skills and industry requirements. It provides personalised learning recommendations to help students become industry-ready.
+Bridging the Gap Between Education and Industry.
+
+UniAlign is an AI-powered platform that identifies skill gaps between university education and industry requirements, helping students improve their skills and career readiness.
